@@ -17,4 +17,4 @@ This public repository collects bug reports, suggestions and requests for OtaCol
 
 - 이 저장소의 글은 누구나 볼 수 있습니다. 이메일·실명 등 개인정보는 적지 마세요. · Everything here is public. Please do not post personal information.
 - 이메일 등 다른 연락처는 없습니다. 제보는 이 저장소의 Issues로만 받습니다. · There is no email or other contact; reports are accepted only through Issues here.
-- 게임 관련 권리는 각 권리자에게 있습니다. 권리자의 요청은 받은 날 안에 반영합니다. · All game-related rights belong to their respective owners. Requests from rights holders are acted on the day they are received.
+- 게임 관련 권리는 각 권리자에게 있습니다. 권리자의 요청은 최대한 빨리, 가능하면 받은 날 안에 반영합니다. 혼자 운영하는 사이트라 당일 반영이 어려울 수도 있는 점 양해 부탁드립니다. · All game-related rights belong to their respective owners. Requests from rights holders are handled as soon as possible, on the same day where we can. This site is run by one person, so same-day handling may not always be possible.
