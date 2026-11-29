@@ -1,0 +1,20 @@
+# OtaCollecta 제보 · Reports
+
+OtaCollecta(수집형 게임 통합 도감 — 공식이 아닌 비영리 팬 사이트)의 오류·건의·요청을 받는 공개 저장소입니다.
+
+This public repository collects bug reports, suggestions and requests for OtaCollecta, an unofficial, non-profit fan site for collection-game character catalogs.
+
+## 제보하기 · Report
+
+[새 제보 쓰기 · New report](https://github.com/nonameko2342/OtaCollecta-reports/issues/new/choose)
+
+| 양식 · Form | 언제 · When |
+|---|---|
+| 오류 제보 · Bug report | 화면·데이터가 이상하거나 기능이 동작하지 않을 때 · Something looks wrong or does not work |
+| 건의·요청 · Suggestion or request | 있었으면 하는 기능, 바꿨으면 하는 점, 그 밖의 요청 · A feature, a change or any other request |
+
+## 알아 두기 · Notes
+
+- 이 저장소의 글은 누구나 볼 수 있습니다. 이메일·실명 등 개인정보는 적지 마세요. · Everything here is public. Please do not post personal information.
+- 이메일 등 다른 연락처는 없습니다. 제보는 이 저장소의 Issues로만 받습니다. · There is no email or other contact; reports are accepted only through Issues here.
+- 게임 관련 권리는 각 권리자에게 있습니다. 권리자의 요청은 받은 날 안에 반영합니다. · All game-related rights belong to their respective owners. Requests from rights holders are acted on the day they are received.

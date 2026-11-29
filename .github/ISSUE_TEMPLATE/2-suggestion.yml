@@ -1,0 +1,20 @@
+name: 건의·요청 / Suggestion or request
+description: 있었으면 하는 기능, 바꿨으면 하는 점, 그 밖의 요청 / A feature, a change or any other request
+title: "[건의] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
+        This is public. Please do not include personal information.
+  - type: textarea
+    id: idea
+    attributes:
+      label: 건의·요청 내용 / Your suggestion or request
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 덧붙일 말 / Notes
