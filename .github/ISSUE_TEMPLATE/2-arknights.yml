@@ -25,7 +25,7 @@ body:
       label: 어떤 문제 / What kind
       options:
         - 정보가 틀림 / Wrong information
-        - 빠진 오퍼레이터·스킨가 있음 / Something is missing
+        - 빠진 오퍼레이터·스킨이 있음 / Something is missing
         - 그림이 안 나오거나 다름 / Picture missing or wrong
         - 날짜·일정이 다름 / Wrong date or schedule
         - 그 밖 / Other

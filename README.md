@@ -12,6 +12,7 @@ This public repository collects bug reports, suggestions and requests for OtaCol
 |---|---|
 | 사이트 오류 · Site bug | 화면이 이상하거나 기능이 동작하지 않을 때 · Something on the site looks wrong or does not work |
 | 명일방주 · Arknights | 명일방주 도감의 정보·그림·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Arknights catalog |
+| 블루 아카이브 · Blue Archive | 블루 아카이브 도감의 정보·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Blue Archive catalog |
 | 건의·요청 · Suggestion or request | 있었으면 하는 기능, 바꿨으면 하는 점, 권리자의 요청, 그 밖의 요청 · A feature, a change, a request from a rights holder or any other request |
 
 게임이 늘면 그 게임 양식이 함께 늘어납니다. · A form is added for each new game.

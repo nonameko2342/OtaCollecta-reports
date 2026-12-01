@@ -1,0 +1,39 @@
+name: 블루 아카이브 / Blue Archive
+description: 블루 아카이브 도감의 정보·목록이 틀렸거나 빠졌을 때 / Wrong or missing data in the Blue Archive catalog
+title: "[블루 아카이브] "
+labels: ["data", "bluearchive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
+        This is public. Please do not include personal information.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 문제 / What kind
+      options:
+        - 성급이 틀림 / Wrong rarity
+        - 학원이 틀림 / Wrong school
+        - 모집 구분이 틀림 / Wrong recruitment type
+        - 출시일이 틀림 / Wrong release date
+        - 이름이 틀림 / Wrong name
+        - 빠진 학생이 있음 / A student is missing
+        - 그 밖 / Other
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 학생 이름 / Student name
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇이 이상한가요? / What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 확인한 곳 / Where you checked
+      placeholder: "예: 게임 안 화면, 공식 공지 / e.g. in-game screen, official notice"
