@@ -1,20 +1,31 @@
-name: 오류 제보 / Bug report
-description: 화면·데이터가 이상하거나 기능이 동작하지 않을 때 / Something looks wrong or does not work
-title: "[오류] "
-labels: ["bug"]
+name: 사이트 오류 / Site bug
+description: 화면이 이상하거나 기능이 동작하지 않을 때 (첫 페이지, 설정, 내보내기·가져오기, 언어, 공지 등) / Something on the site looks wrong or does not work
+title: "[사이트] "
+labels: ["bug", "site"]
 body:
   - type: markdown
     attributes:
       value: |
         이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
         This is public. Please do not include personal information.
+  - type: dropdown
+    id: part
+    attributes:
+      label: 어디서 / Where
+      options:
+        - 첫 페이지 / Home
+        - 도감 화면·검색·필터 / Catalog, search, filters
+        - 보유 표시·되돌리기 / Marking owned, undo
+        - 내보내기·가져오기·설정 / Export, import, settings
+        - 언어·글 / Language, wording
+        - 공지·안내 페이지 / Notices, About
+        - 그 밖 / Other
+    validations:
+      required: true
   - type: input
     id: where
     attributes:
-      label: 어디서 / Where
-      description: 페이지 주소, 게임·캐릭터 이름 등 / Page URL, game or character name
-    validations:
-      required: true
+      label: 페이지 주소 / Page URL
   - type: textarea
     id: what
     attributes:

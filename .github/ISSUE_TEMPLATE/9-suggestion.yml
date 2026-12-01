@@ -8,6 +8,18 @@ body:
       value: |
         이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
         This is public. Please do not include personal information.
+  - type: dropdown
+    id: about
+    attributes:
+      label: 무엇에 대한 것인가요? / What is it about?
+      options:
+        - 사이트 전체 / The site
+        - 명일방주 / Arknights
+        - 다른 게임·새 게임 / Another game
+        - 권리자의 요청 / Request from a rights holder
+        - 그 밖 / Other
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:
