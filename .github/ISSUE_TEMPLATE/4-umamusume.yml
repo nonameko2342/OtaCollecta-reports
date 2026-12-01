@@ -1,0 +1,40 @@
+name: 우마무스메 / Umamusume
+description: 우마무스메 도감·서포트 카드의 정보·그림·목록이 틀렸거나 빠졌을 때 / Wrong or missing data in the Umamusume catalog
+title: "[우마무스메] "
+labels: ["data", "umamusume"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
+        This is public. Please do not include personal information.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 문제 / What kind
+      options:
+        - 성급·등급이 틀림 / Wrong rarity
+        - 서포트 카드 종류가 틀림 / Wrong support card type
+        - 획득(뽑기·배포)이 틀림 / Wrong way to get
+        - 출시일이 틀림 / Wrong release date
+        - 이름이 틀림 / Wrong name
+        - 그림이 틀리거나 안 보임 / Wrong or missing picture
+        - 빠진 것이 있음 / Something is missing
+        - 그 밖 / Other
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 이름 · 옷 또는 카드 이름 / Name · outfit or card title
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇이 이상한가요? / What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 확인한 곳 / Where you checked
+      placeholder: "예: 게임 안 화면, 공식 공지 / e.g. in-game screen, official notice"
