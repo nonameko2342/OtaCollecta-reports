@@ -14,6 +14,7 @@ This public repository collects bug reports, suggestions and requests for OtaCol
 | 명일방주 · Arknights | 명일방주 도감의 정보·그림·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Arknights catalog |
 | 블루 아카이브 · Blue Archive | 블루 아카이브 도감의 정보·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Blue Archive catalog |
 | 우마무스메 · Umamusume | 우마무스메 도감·서포트 카드의 정보·그림·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Umamusume catalog |
+| 명일방주 엔드필드 · Arknights Endfield | 엔드필드 도감·무기 탭의 정보·그림·목록이 틀렸거나 빠졌을 때 · Wrong or missing data in the Arknights Endfield catalog |
 | 건의·요청 · Suggestion or request | 있었으면 하는 기능, 바꿨으면 하는 점, 권리자의 요청, 그 밖의 요청 · A feature, a change, a request from a rights holder or any other request |
 
 게임이 늘면 그 게임 양식이 함께 늘어납니다. · A form is added for each new game.

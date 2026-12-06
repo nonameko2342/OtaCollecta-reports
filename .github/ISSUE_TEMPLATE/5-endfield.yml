@@ -1,0 +1,41 @@
+name: 명일방주 엔드필드 / Arknights Endfield
+description: 엔드필드 도감·무기 탭의 정보·그림·목록이 틀렸거나 빠졌을 때 / Wrong or missing data in the Arknights Endfield catalog
+title: "[엔드필드] "
+labels: ["data", "endfield"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글은 누구나 볼 수 있어요. 이메일·실명 등 개인정보는 적지 마세요.
+        This is public. Please do not include personal information.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 문제 / What kind
+      options:
+        - 성급이 틀림 / Wrong rarity
+        - 직업·속성이 틀림 / Wrong class or element
+        - 무기 유형이 틀림 / Wrong weapon type
+        - 모집(한정·상시·무료 배포)이 틀림 / Wrong recruitment
+        - 무기의 얻는 방법·전용 주인이 틀림 / Wrong way to get or signature owner of a weapon
+        - 이름이 틀림 / Wrong name
+        - 그림이 틀리거나 안 보임 / Wrong or missing picture
+        - 빠진 것이 있음 / Something is missing
+        - 그 밖 / Other
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 오퍼레이터 또는 무기 이름 / Operator or weapon name
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇이 이상한가요? / What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 확인한 곳 / Where you checked
+      placeholder: "예: 게임 안 화면, 공식 사이트 / e.g. in-game screen, official site"
